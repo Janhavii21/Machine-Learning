@@ -1,0 +1,3 @@
+ Iris Classification with Random Forest & Hyperparameter TuningThis Jupyter Notebook performs exploratory data analysis and tunes a Random Forest Classifier on the Iris dataset using 5-fold cross-validation. 
+
+ OverviewData Inspection: Loads iris.csv using pandas, target-encodes the species column with LabelEncoder, and prints summary statistics.  Hyperparameter Tuning: Iterates through combinations of tree counts (n_estimators: [5, 10, 50, 100, 200]) and maximum tree depths (max_depth: [1, 2, 3, 5, None]).  Cross-Validation & Evaluation: Evaluates model performance using 5-fold cross-validation (cross_val_score), formats results into a clear pivot table, and identifies the best parameter configuration. 

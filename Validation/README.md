@@ -1,0 +1,3 @@
+Iris Species Classification with Decision TreesThis Jupyter Notebook demonstrates data loading, exploratory inspection, and supervised classification on the Iris dataset using a Decision Tree Classifier.
+
+OverviewData Inspection: Loads iris.csv using pandas, outputs dataset structure, and calculates descriptive statistics (df.describe()).  Hyperparameter Tuning (Hold-out Validation): Splits the dataset (70% train, 30% validation) to evaluate decision tree performance across varying maximum depths (1 to 5) and identify the optimal tree depth.  Model Evaluation (Stratified K-Fold CV): Evaluates the optimal decision tree model using Stratified 5-Fold Cross-Validation to measure mean accuracy across all folds. 

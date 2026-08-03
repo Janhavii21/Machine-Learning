@@ -1,0 +1,1 @@
+This project demonstrates a simple Machine Learning workflow using Python to predict employee salaries based on years of experience. The notebook loads a dataset, performs exploratory data analysis (EDA), builds a Simple Linear Regression model, and evaluates its performance to check for model overfitting/generalization.

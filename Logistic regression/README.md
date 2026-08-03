@@ -1,0 +1,2 @@
+Diabetes Risk Classification Model
+A Machine Learning classification project built in Python using scikit-learn to predict diabetes risk from clinical patient data. The workflow includes cleaning missing clinical values, feature scaling using StandardScaler, and training a Logistic Regression model that achieves 75.3% prediction accuracy.  

@@ -1,0 +1,5 @@
+Pizza Price PredictionThis repository contains a Jupyter/Google Colab notebook that builds a machine learning regression model to predict pizza prices based on various attributes.
+
+Features & DatasetThe model utilizes a dataset (Pizza-Price.csv) with the following features:Extra Cheese (Yes/No)Extra Mushroom (Yes/No)Size by Inch (Numeric diameter)Extra Spicy (Yes/No)Price (Target variable)
+
+Project Overview & WorkflowData Ingestion: Uploads and loads raw CSV data into a Pandas DataFrame via Google Colab file utilities.Preprocessing:Drops non-predictive identifiers (Restaurant).Converts categorical binary features (yes/no) into numerical indicators (1/0).Model Training & Evaluation:Splits data into training and testing sets (80/20 split) using scikit-learn.Trains a Decision Tree Regressor (max_depth=3).Evaluates performance using Mean Squared Error (MSE) and $R^2$ Score.Visualization: Plots and displays the trained decision tree structure using matplotlib.

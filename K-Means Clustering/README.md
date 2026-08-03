@@ -1,0 +1,4 @@
+Wine Clustering Analysis
+This repository contains a Jupyter Notebook (.ipynb) performing exploratory data analysis (EDA) and unsupervised machine learning on a wine chemistry dataset.
+
+OverviewData Processing & EDA: Loads wine-clustering.csv using pandas, inspects statistical summaries (df.describe()), and checks for missing values.Feature Scaling: Standardizes features with StandardScaler to prepare the data for distance-based clustering.Dimensionality Reduction & Clustering: Implements K-Means Clustering and utilizes the Elbow Method (with matplotlib visualizations) to determine the optimal number of clusters approximately 3
